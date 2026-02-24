@@ -1,0 +1,23 @@
+[
+  {
+    "id": "infantry",
+    "name": "Infantry",
+    "moveSpeed": 100,
+    "hp": 100,
+    "defense": 10
+  },
+  {
+    "id": "cavalry",
+    "name": "Cavalry",
+    "moveSpeed": 150,
+    "hp": 120,
+    "defense": 8
+  },
+  {
+    "id": "archer",
+    "name": "Archer",
+    "moveSpeed": 80,
+    "hp": 80,
+    "defense": 5
+  }
+]

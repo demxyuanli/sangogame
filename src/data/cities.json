@@ -1,0 +1,44 @@
+[
+  {
+    "id": "city_001",
+    "name": "Ye Cheng",
+    "province": "Ji Zhou",
+    "faction": "wei",
+    "x": 40,
+    "y": 10,
+    "resources": {
+      "gold": 1000,
+      "food": 5000,
+      "population": 50000
+    },
+    "scale": "large"
+  },
+  {
+    "id": "city_002",
+    "name": "Xu Chang",
+    "province": "Yu Zhou",
+    "faction": "wei",
+    "x": 35,
+    "y": 20,
+    "resources": {
+      "gold": 1200,
+      "food": 6000,
+      "population": 60000
+    },
+    "scale": "large"
+  },
+  {
+    "id": "city_003",
+    "name": "Xin Ye",
+    "province": "Jing Zhou",
+    "faction": "shu",
+    "x": 30,
+    "y": 25,
+    "resources": {
+      "gold": 500,
+      "food": 2000,
+      "population": 20000
+    },
+    "scale": "small"
+  }
+]

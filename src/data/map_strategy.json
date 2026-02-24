@@ -1,0 +1,8 @@
+{
+  "width": 80,
+  "height": 45,
+  "terrain": [
+    "plain", "mountain", "river", "forest"
+  ],
+  "defaultTerrain": "plain"
+}

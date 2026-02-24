@@ -1,0 +1,78 @@
+[
+  {
+    "id": "liu_bei",
+    "name": "Liu Bei",
+    "avatar": "liu_bei.png",
+    "faction": "shu",
+    "troopType": "infantry",
+    "skills": ["benevolence"],
+    "stats": {
+      "strength": 75,
+      "intelligence": 74,
+      "command": 80
+    },
+    "level": 1,
+    "equipment": {
+      "weapon": "sword_basic",
+      "armor": "leather_armor",
+      "accessory": "straw_sandals"
+    }
+  },
+  {
+    "id": "guan_yu",
+    "name": "Guan Yu",
+    "avatar": "guan_yu.png",
+    "faction": "shu",
+    "troopType": "cavalry",
+    "skills": ["dragon_strike"],
+    "stats": {
+      "strength": 98,
+      "intelligence": 75,
+      "command": 95
+    },
+    "level": 1,
+    "equipment": {
+      "weapon": "spear_basic",
+      "armor": "chain_mail",
+      "accessory": "red_hare"
+    }
+  },
+  {
+    "id": "zhang_fei",
+    "name": "Zhang Fei",
+    "avatar": "zhang_fei.png",
+    "faction": "shu",
+    "troopType": "cavalry",
+    "skills": ["tiger_roar"],
+    "stats": {
+      "strength": 99,
+      "intelligence": 30,
+      "command": 85
+    },
+    "level": 1,
+    "equipment": {
+      "weapon": "spear_basic",
+      "armor": "leather_armor",
+      "accessory": "wine_jar"
+    }
+  },
+  {
+    "id": "cao_cao",
+    "name": "Cao Cao",
+    "avatar": "cao_cao.png",
+    "faction": "wei",
+    "troopType": "cavalry",
+    "skills": ["ambition"],
+    "stats": {
+      "strength": 72,
+      "intelligence": 91,
+      "command": 98
+    },
+    "level": 5,
+    "equipment": {
+      "weapon": "sword_basic",
+      "armor": "plate_mail",
+      "accessory": "meng_de_manual"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "event_001",
+    "name": "Three Visits",
+    "trigger": {
+      "type": "enter_government",
+      "cityId": "city_003",
+      "chapter": 1
+    },
+    "steps": [
+      {
+        "type": "dialogue",
+        "textKey": "dialogue_three_visits_1",
+        "speaker": "liu_bei",
+        "nextStep": "choice_1"
+      },
+      {
+        "id": "choice_1",
+        "type": "choice",
+        "textKey": "choice_three_visits",
+        "options": [
+          {
+            "labelKey": "visit_again",
+            "nextStep": "dialogue_success",
+            "setFlag": "visited_zhuge_liang"
+          },
+          {
+            "labelKey": "give_up",
+            "nextStep": "dialogue_fail",
+            "setFlag": "gave_up_zhuge_liang"
+          }
+        ]
+      },
+      {
+        "id": "dialogue_success",
+        "type": "dialogue",
+        "textKey": "dialogue_three_visits_success",
+        "speaker": "zhuge_liang",
+        "nextStep": "end"
+      },
+      {
+        "id": "dialogue_fail",
+        "type": "dialogue",
+        "textKey": "dialogue_three_visits_fail",
+        "speaker": "zhang_fei",
+        "nextStep": "end"
+      }
+    ]
+  }
+]

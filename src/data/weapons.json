@@ -1,0 +1,35 @@
+[
+  {
+    "id": "sword_basic",
+    "name": "Iron Sword",
+    "type": "melee",
+    "range": 50,
+    "aoeRadius": 30,
+    "damage": 10,
+    "fireInterval": 1000,
+    "orbitSpeed": 90,
+    "effectKey": "none"
+  },
+  {
+    "id": "spear_basic",
+    "name": "Iron Spear",
+    "type": "melee",
+    "range": 80,
+    "aoeRadius": 20,
+    "damage": 12,
+    "fireInterval": 1200,
+    "orbitSpeed": 60,
+    "effectKey": "pierce"
+  },
+  {
+    "id": "bow_basic",
+    "name": "Short Bow",
+    "type": "ranged",
+    "range": 300,
+    "aoeRadius": 10,
+    "damage": 8,
+    "fireInterval": 1500,
+    "orbitSpeed": 0,
+    "effectKey": "projectile"
+  }
+]
